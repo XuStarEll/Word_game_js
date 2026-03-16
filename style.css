@@ -1,0 +1,148 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Orbitron', sans-serif;
+  background: radial-gradient(ellipse at top, #0f0022, #000);
+  color: #b3faff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.game-container {
+  background: rgba(20, 20, 50, 0.85);
+  border: 2px solid #00f0ff;
+  border-radius: 15px;
+  padding: 40px;
+  width: 90%;
+  max-width: 550px;
+  text-align: center;
+  box-shadow: 0 0 10px #00f0ff, 0 0 30px #9400d3, inset 0 0 20px #222;
+}
+
+h1, h2 {
+  color: #a6ff00;
+  text-shadow: 0 0 5px #0ff, 0 0 10px #0ff;
+}
+
+#feedback {
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #ffcc00;
+}
+
+#score {
+  color: #66ff66;
+  font-weight: bold;
+}
+
+/* === INDEX PAGE === */
+.index-page form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: rgba(10, 10, 30, 0.9);
+  padding: 30px;
+  border-radius: 15px;
+  border: 2px solid #00f0ff;
+  box-shadow: 0 0 10px #00f0ff, 0 0 20px #9400d3;
+}
+
+.index-page input, .index-page select {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  text-align: center;
+  background: #111;
+  color: #00ffcc;
+}
+
+.index-page input[type="submit"] {
+  cursor: pointer;
+  background-color: #00ffa5;
+  color: #000;
+  transition: 0.3s;
+}
+
+.index-page input[type="submit"]:hover {
+  background-color: #00cccc;
+}
+
+/* === CLASSIC PAGE === */
+.classic-page #wordContainer input {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+  margin: 5px;
+  font-size: 24px;
+  background: #000;
+  color: #0ff;
+  border: 2px solid #0ff;
+  border-radius: 10px;
+}
+
+.classic-page #submitBtn {
+  padding: 10px 20px;
+  font-size: 18px;
+  margin-top: 15px;
+  cursor: pointer;
+  background-color: #111;
+  color: #00ffcc;
+  border: 2px solid #00f0ff;
+  border-radius: 10px;
+  box-shadow: 0 0 8px #00f0ff;
+  transition: 0.2s ease-in-out;
+}
+
+.classic-page #submitBtn:hover {
+  background-color: #00ffa5;
+  color: #000;
+}
+
+/* === MULTIPLE PAGE === */
+.multiple-page #wordContainer {
+  font-size: 28px;
+  margin: 20px 0;
+  color: #66ffff;
+  letter-spacing: 10px;
+}
+
+.multiple-page #optionsContainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.multiple-page #optionsContainer button {
+  padding: 10px 20px;
+  font-size: 20px;
+  background-color: #111;
+  border: 2px solid #00f0ff;
+  color: #00ffcc;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00f0ff;
+  transition: 0.2s ease-in-out;
+}
+
+.multiple-page #optionsContainer button:hover {
+  background-color: #00ffa5;
+  color: #000;
+}
+.final-message {
+  font-size: 18px;
+  color: #ffcc00;
+  text-shadow: 0 0 10px #ffcc00;
+  line-height: 1.6;
+}
+.final-message i {
+  margin-right: 6px;
+  color: #00ffcc;
+}

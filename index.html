@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CyberWord - Start</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="index-page">
+  <div class="game-container">
+    <h1>Welcome to CyberWord</h1>
+    <form id="gameForm">
+      <input type="text" id="username" placeholder="Enter your name" required />
+      <select id="topic" required>
+        <option value="animals">Animals</option>
+        <option value="fruits">Fruits</option>
+        <option value="jobs">Jobs</option>
+        <option value="technology">Technology</option>
+        <option value="law">Law</option>
+      </select>
+      <div>
+        <label><input type="radio" name="mode" value="classic" checked /> Classic Mode</label>
+        <label><input type="radio" name="mode" value="multiple" /> Multiple Choice Mode</label>
+      </div>
+      <input type="submit" value="Start Game" />
+    </form>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+
